@@ -2333,14 +2333,19 @@ function money(x){return x==null?'—':'$'+Number(x).toFixed(2);}
 (function(){
   const n=DATA.news;const el=document.getElementById('p-news');
   if(!n.tickers){el.innerHTML='<div class="warn">暂无新闻数据</div>';return;}
+  const ts=Object.keys(n.tickers).filter(function(t){return n.tickers[t].news&&n.tickers[t].news.length;});
   let h='<div class="warn">【重大】= 命中财报/指引/评级/并购/监管/宏观关键词</div><div class="sect">宏观 / 市场</div>';
   (n.macro||[]).forEach(function(m){h+='<div class="ntitle">'+(m.impact?'<span class="impact">【重大】</span>':'')+'<a href="'+m.link+'" target="_blank">'+m.title+'</a> <span class="nmeta">'+m.time+' '+m.publisher+'</span></div>';});
-  Object.keys(n.tickers).forEach(function(t){
-    const e=n.tickers[t];if(!e.news||!e.news.length)return;
-    h+='<div class="sect">'+t+'（'+e.sector+'）</div>';
-    e.news.slice().sort((a,b)=>((b.impact?1:0)-(a.impact?1:0))).forEach(function(m){h+='<div class="ntitle">'+(m.impact?'<span class="impact">【重大】</span>':'')+'<a href="'+m.link+'" target="_blank">'+m.title+'</a> <span class="nmeta">'+m.time+' '+m.publisher+'</span></div>';});
-  });
+  h+='<div class="sect">个股新闻</div><div style="margin:8px 0"><select id="newsSel" onchange="newsShow(this.value)" style="background:#161b22;border:1px solid #30363d;color:#e6edf3;padding:6px 10px;border-radius:8px;font-size:14px;cursor:pointer">';
+  ts.forEach(function(t){h+='<option value="'+t+'">'+t+'（'+n.tickers[t].sector+'）</option>';});
+  h+='</select></div><div id="newsBox"></div>';
   el.innerHTML=h;
+  window.newsShow=function(t){
+    const e=n.tickers[t];let x='';
+    (e.news||[]).slice().sort((a,b)=>((b.impact?1:0)-(a.impact?1:0))).forEach(function(m){x+='<div class="ntitle">'+(m.impact?'<span class="impact">【重大】</span>':'')+'<a href="'+m.link+'" target="_blank">'+m.title+'</a> <span class="nmeta">'+m.time+' '+m.publisher+'</span></div>';});
+    document.getElementById('newsBox').innerHTML=x||'<div class="warn">暂无新闻</div>';
+  };
+  if(ts.length)newsShow(ts[0]);
 })();
 </script>
 <script>
