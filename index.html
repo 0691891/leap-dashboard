@@ -89,6 +89,7 @@ select{background:#161b22;color:#e6edf3;border:1px solid #30363d;border-radius:8
 <button data-g="research" onclick="tab('news')">新闻</button>
 <button data-g="research" onclick="tab('desk')">研究桌日报</button>
 <button data-g="research" onclick="tab('macro')">跨资产 Macro</button>
+<button data-g="research" onclick="tab('sana')">Sana的比特币抄底</button>
 <button data-g="pricing" onclick="tab('stock')">正股基本面</button>
 <button data-g="pricing" onclick="tab('pricing')">定价机会</button>
 <button data-g="exec" onclick="tab('entry')">入场建议</button>
@@ -1742,6 +1743,79 @@ A：网站目前有链接就能打开（Isen 正在给它加登录权限）。�
 </table>
 <div class="warn">局限：先验敞口矩阵含事后认知（in-sample 先验），回测验证的是状态→轮动机制而非先验本身；XLRE/XLC 历史短，早期宇宙较小；月度调仓忽略月内 regime 翻转；无 CPI/点阵图未来信息。</div>
 <div class="sub">数据日期 2026-12-11｜生成 2026-12-11 16:59 ET｜IV/RV 来源 scan 报告 2026-12-11（未覆盖 N/A）｜技术筛选，仅供参考，不构成买卖建议</div></div>
+<div id="p-sana" style="display:none">
+<div class="sect">₿ Sana 的比特币抄底指南（数据 2026-12-13，每轮扫描自动更新）</div>
+<div class="warn"><b>先说判决：现在是「可以开始分批买」的区间，但绝对不能一把梭。</b>
+比特币从历史最高 $124,753（2025-10-06）跌到 <b>$47,866</b>，跌了 <b>-62%</b>——历史上这种深度出现过 3 次，每次最后都涨回新高，但最惨的一次从高点到回本等了 <b>3 年</b>，中间还多跌了 20 多个点。所以打法只有一种：<b>分批买、留足现金、跌了再买</b>。</div>
+
+<div class="cards">
+<div class="card"><div class="k">比特币现价</div><div class="v">$47,866</div><div class="s">近 30 天 -30% ▼</div></div>
+<div class="card"><div class="k">历史最高</div><div class="v">$124,753</div><div class="s">2025-10-06</div></div>
+<div class="card"><div class="k">已跌</div><div class="v">-62%</div><div class="s">本轮最低 $43,018</div></div>
+<div class="card"><div class="k">便宜程度（Mayer 倍数）</div><div class="v">0.69</div><div class="s">&lt;1 = 低于 200 日均线，历史上偏便宜；&gt;2.4 = 过热</div></div>
+<div class="card"><div class="k">恐慌程度（RSI）</div><div class="v">29.3</div><div class="s">&lt;30 = 超卖恐慌区</div></div>
+</div>
+
+<div class="sect">📍 价格区间表：跌到哪、买多少（假设总资金 $100,000）</div>
+<table>
+<tr><th>区间</th><th>价格</th><th>距最高点</th><th>动作</th><th>金额</th><th>为什么</th></tr>
+<tr><td><b>第一批（现在）</b></td><td class="num">$45,000–50,000</td><td class="num">-60% 上下</td><td><b style="color:#3fb950">买</b></td><td class="num">$15,000</td><td style="white-space:normal">已跌 6 成、RSI 超卖、Mayer 0.69 历史低位区，先上车防踏空</td></tr>
+<tr><td>第二批</td><td class="num">$37,000–40,000</td><td class="num">-70%（$37,426）</td><td>跌到再买</td><td class="num">$15,000</td><td style="white-space:normal">2018、2022 两轮熊市都跌穿 -70% 才见底，留钱等这一档</td></tr>
+<tr><td>第三批（极端）</td><td class="num">$30,000–33,000</td><td class="num">-75% 上下</td><td>跌到再买</td><td class="num">$15,000</td><td style="white-space:normal">2022 年谷底深度（-77%）；真跌到这里是历史级便宜</td></tr>
+<tr><td>第四批（确认）</td><td class="num">站回 200 日线（现 $69,704）</td><td class="num">—</td><td>涨确认再追</td><td class="num">$15,000</td><td style="white-space:normal">趋势反转确认后补仓，买贵一点但确定性高</td></tr>
+<tr><td><b>以太坊（小仓）</b></td><td class="num">现 $1,475 / $1,000 附近</td><td class="num">-70%</td><td>分两小批</td><td class="num">$7,500 + $7,500</td><td style="white-space:normal">ETH 跌得更深（-70% 档 $1,449 已到）但也更弱，只配小仓</td></tr>
+<tr><td><b>现金保留</b></td><td class="num">—</td><td class="num">—</td><td><b>不动</b></td><td class="num"><b>≥ $25,000</b></td><td style="white-space:normal">悲观假设：万一跌破 $30,000 还有子弹，心态不崩</td></tr>
+</table>
+<div class="sug"><ul>
+<li><b>总仓位上限：比特币最多 $60,000（60%）、以太坊最多 $15,000、现金至少留 $25,000。</b>这是按「最坏情况」算的：就算买完再腰斩，账户最多亏约 3 成，不伤筋骨。</li>
+<li><b>怎么买最省心：</b>买美股上市的比特币 ETF <b>IBIT</b>、以太坊 ETF <b>ETHA</b>（已加入我们的扫描宇宙，每日四轮自动盯评级）；不用开币圈账户、不用管钱包私钥。</li>
+<li><b>什么时候卖：</b>涨回历史高点 $124,753 附近分批卖一半；Mayer 倍数 &gt;2.4（价格是 200 日均线的 2.4 倍）历史上是过热区，清仓走人。</li>
+<li><b>失效条件（认错线）：</b>周线收盘跌破 $30,000 且一个月站不回来 → 停买、重新评估，不无脑补仓。</li>
+</ul></div>
+
+<div class="sect">✅ 合理抄底信号清单（机械可判定，满足越多越值得买）</div>
+<div class="sug"><ul>
+<li>距历史高点回撤 ≥ <b>50%</b>（现在 -62% ✓）</li>
+<li>RSI &lt; <b>30</b> 超卖（现在 29.3 ✓）</li>
+<li>Mayer 倍数 &lt; <b>0.8</b>（现在 0.69 ✓；历史大底多在 0.5–0.7）</li>
+<li>价格低于 200 日均线 30% 以上（现在均线 $69,704 ✓）</li>
+<li>跌势放缓：连续 2–4 周不再创新低、周线收阳（⏳ 还没确认——所以只买第一批）</li>
+<li>站回 50 日均线（现 $64,336）= 短线反弹确认，可提前打第四批</li>
+</ul></div>
+
+<div class="sect">📊 策略回测：$100,000 五种打法对比（比特币日线，含 0.1% 交易成本）</div>
+<table><tr><th>策略（本金 $100,000）</th><th>近 3 年期末</th><th>年化</th><th>最大回撤</th><th>近 5 年期末</th><th>年化</th><th>最大回撤</th></tr><tr><td style="white-space:normal;min-width:280px">① 回撤分档抄底（跌 -30/-40/-50/-60% 分批买、拿住）</td><td class="num">$78,660</td><td class="num">-7.7%</td><td class="num">-39%</td><td class="num">$195,352</td><td class="num">+14.3%</td><td class="num">-66%</td></tr><tr><td style="white-space:normal;min-width:280px">② 回撤分档 + 创新高全卖重置</td><td class="num">$78,660</td><td class="num">-7.7%</td><td class="num">-39%</td><td class="num">$189,966</td><td class="num">+13.7%</td><td class="num">-40%</td></tr><tr><td style="white-space:normal;min-width:280px">③ 海底捞月信号（趋势好时回调 5–15% 反弹才买）</td><td class="num">$123,558</td><td class="num">+7.3%</td><td class="num">-27%</td><td class="num">$175,366</td><td class="num">+11.9%</td><td class="num">-21%</td></tr><tr><td style="white-space:normal;min-width:280px">④ 一次性全仓买入持有</td><td class="num">$111,488</td><td class="num">+3.7%</td><td class="num">-66%</td><td class="num">$102,312</td><td class="num">+0.5%</td><td class="num">-69%</td></tr><tr><td style="white-space:normal;min-width:280px">⑤ 每月等额定投</td><td class="num">$65,823</td><td class="num">-13.0%</td><td class="num">-59%</td><td class="num">$110,492</td><td class="num">+2.0%</td><td class="num">-64%</td></tr></table>
+<div class="sug"><ul>
+<li><b>读法：</b>近 3 年是先涨后崩的窗口，分档抄底买在了半山腰（期末 $78,660）——这正是「分批+留现金」要防的事；近 5 年（含 2022 大熊市）分档抄底期末 <b>$195,352</b>、全场第一，一次性全仓只有 $102,312。</li>
+<li>海底捞月信号打法回撤最小（3 年 -27%、5 年 -21%），适合不想大亏的人，但要盯信号、会错过最低点。</li>
+<li>每月定投在下跌窗口最差：钱在高位就投完了。定投适合横盘/慢牛，不适合抄底。</li>
+<li>2017 年至今全程：一次性全仓期末 $4.79M 看着最赚，但中途最大回撤 <b>-83%</b>——真金白银没几个人拿得住。回测是上界，样本只有几轮熊市，过去不代表未来。</li>
+</ul></div>
+
+<div class="sect">🕰 历史上跌这么惨，后来怎么样了</div>
+<table><tr><th>熊市轮次</th><th>最深跌幅</th><th>涨回新高日期</th><th>高点到回本</th></tr><tr><td>2017-12-16 高点 $19,497</td><td class="num">-83%（$3,237）</td><td>2020-11-30</td><td class="num">1080 天</td></tr><tr><td>2021-04-13 高点 $63,503</td><td class="num">-53%（$29,807）</td><td>2021-10-19</td><td class="num">189 天</td></tr><tr><td>2021-11-08 高点 $67,567</td><td class="num">-77%（$15,787）</td><td>2024-03-04</td><td class="num">847 天</td></tr><tr><td>2025-10-06 高点 $124,753</td><td class="num">-66%（$43,018）</td><td>还没回本（进行中）</td><td class="num">—</td></tr></table>
+<div class="sug"><ul><li>规律：跌 50% 以上的大熊市共 3 轮（不含本轮），谷底深度 -53% / -77% / -83%，回本耗时 0.5–3 年。<b>抄底赚的是「等得起」的钱</b>——这笔钱 2–3 年内不用，才适合进场。</li></ul></div>
+
+<div class="sect">Ξ 以太坊（附带一节）</div>
+<div class="sug"><ul>
+<li>现价 <b>$1,475</b>，距最高 $4,831（2025-08-22）已跌 <b>-70%</b>，比比特币跌得深；RSI 35.9、Mayer 0.72。</li>
+<li>回测更难看：近 5 年五种打法只有「分档+创新高全卖」赚钱（$177,634），其余全亏；ETH 历史最大回撤 -94%。</li>
+<li>结论：<b>只配小仓</b>（≤$15,000 分两批：现价区 $7,500、$1,000 附近 $7,500），主力放比特币。用 ETHA 买，同 IBIT 一起每日扫描监控。</li>
+</ul></div>
+
+<div class="sect">💊 CRDL（Cardiol Therapeutics）单独分析 — 判决：<span style="color:#f85149">不能抄底，只观察</span></div>
+<div class="sug"><ul>
+<li><b>它是什么：</b>加拿大临床期小药企，核心药 CardiolRx（口服抗炎药）治复发性心包炎，<b>三期临床 MAVERIC</b> 进行中，FDA 孤儿药资格；无任何已上市产品、<b>零收入</b>。现价 <b>$0.875</b>（12/11 收），市值约 $1.1 亿。</li>
+<li><b>为什么不能抄底 ① 跌破 $1：</b>股价在 $1 以下有纳斯达克退市警告风险；从 9 月高点 $2.29 已跌 <b>-62%</b>，20/50/200 日均线全在头顶（$0.90/$1.04/$1.29），趋势没止跌。</li>
+<li><b>② 稀释压顶：</b>11 月刚设 <b>$7,500 万 ATM 增发</b>（Jefferies，可随时按市价卖新股，相当于市值 7 成的潜在抛压）；现金 C$2,920 万、每季烧约 C$460 万，跑道到 2028 年一季度——够撑到读出，但股价越涨越有人卖。</li>
+<li><b>③ 二元事件：</b>三期结果 <b>2027 年中</b>才出，成败一锤定音；入组从 110 人扩到 150 人是因为盲态下复发事件比预期少（解读中性偏谨慎），读出已从 2027 一季度推迟到年中。中间半年多没有催化剂，只有增发。</li>
+<li><b>④ 流动性太差：</b>日均成交额仅约 <b>$47 万</b>，期权链形同虚设（最远 2027 年 6 月、价差 154%）；不符合我们宇宙的入库标准（需 ≥$1 亿日均成交额+真实 LEAP 链），<b>未入库</b>。</li>
+<li><b>不是完全没亮点：</b>二期数据不错（复发率 5.8→0.9 次/年，非对照）、现金跑道覆盖读出、孤儿药赛道有并购想象（H.C. Wainwright 点名）。所以是「只观察」不是「拉黑」。</li>
+<li><b>什么情况下再看：</b>站回 $1.00 并守住、放量突破 50 日线 $1.04、ATM 增发进度明朗，或 2027 年读出前有明确数据信号。真想参与也只能是 <b>≤1–2% 的彩票仓</b>，亏光不心疼的那种，绝不能当抄底主力。</li>
+</ul></div>
+
+<div class="warn">风险提示：比特币历史最大回撤约 -83%、以太坊 -94%；本页回测为单一资产、样本仅数轮熊市，过去不代表未来。分批计划按悲观假设设计，不保证赚钱。技术筛选，仅供参考，不构成买卖建议。数据：yfinance BTC-USD/ETH-USD 日线（2016-01-01..2026-12-13 (4000 bars)）；CRDL 价格 2026-12-11 收盘、财务为 Q3 2026 季报。</div>
+</div>
 <div id="p-backtest" style="display:none"><div class="tabs" id="btswitch"><button class="active" onclick="btView('main')">策略回测</button><button onclick="btView('swing')"><img src="data:image/svg+xml;base64,Cgo8c3ZnICB2aWV3Qm94PSIwIDAgNTYgMzMiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgeG1sbnM6c2VyaWY9Imh0dHA6Ly93d3cuc2VyaWYuY29tLyIgc3R5bGU9ImZpbGwtcnVsZTpldmVub2RkO2NsaXAtcnVsZTpldmVub2RkO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDoyOyI+CiAgICA8ZyB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwxLC0xNi41NDg1LC0yOC40OTQ0KSI+CiAgICAgICAgPHBhdGggZD0iTTE2LjU0OSw1MC4yNzRDMTYuNTQ5LDQ0LjUgMjEuMjc3LDQwLjAwNSAyNy40MzgsNDAuMDA1QzMxLjAwNCw0MC4wMDUgMzQuMjU5LDQxLjU5MyAzNi4xMTksNDMuOTk2TDMzLjQ0NSw0Ni42N0MzMi43MzYsNDUuNzYyIDMxLjgzMSw0NS4wMjYgMzAuNzk4LDQ0LjUxNkMyOS43NjUsNDQuMDA2IDI4LjYyOSw0My43MzYgMjcuNDc3LDQzLjcyNUMyMy43OTYsNDMuNzI1IDIwLjg1LDQ2LjQ3NyAyMC44NSw1MC4yNzRDMjAuODUsNTQuMTExIDIzLjc5Niw1Ni44NjMgMjcuNDc3LDU2Ljg2M0MyOC42NzEsNTYuODYxIDI5Ljg0OCw1Ni41ODQgMzAuOTE3LDU2LjA1M0MzMS45ODUsNTUuNTIyIDMyLjkxNyw1NC43NTEgMzMuNjM5LDUzLjgwMUwzNi4yNzQsNTYuMzk4QzM0LjQ5Miw1OC45MTcgMzEuMDgxLDYwLjU4MyAyNy40MzgsNjAuNTgzQzIxLjI3Nyw2MC41ODMgMTYuNTQ5LDU2LjA4OCAxNi41NDksNTAuMjc0WiIgc3R5bGU9ImZpbGw6cmdiKDM3LDkxLDIyNyk7ZmlsbC1ydWxlOm5vbnplcm87Ii8+CiAgICAgICAgPHJlY3QgeD0iMzkuNzYyIiB5PSI0MC43MDIiIHdpZHRoPSI0LjIyNCIgaGVpZ2h0PSIxOS4xODMiIHN0eWxlPSJmaWxsOnJnYigzNyw5MSwyMjcpO2ZpbGwtcnVsZTpub256ZXJvOyIvPgogICAgICAgIDxwYXRoIGQ9Ik01MS44NTQsNTQuNzMxTDUxLjg1NCw0NC4yNjhMNDcuMjQyLDQ0LjI2OEw0Ny4yNDIsNDAuNzAyTDUyLjA0Nyw0MC43MDJMNTIuMDQ3LDM2LjU5NEw1NiwzNC42NTZMNTYsNDAuNzAyTDYyLjI3OSw0MC43MDJMNjIuMjc5LDQ0LjI2OEw1Niw0NC4yNjhMNTYsNTQuMDM0QzU2LDU1Ljk3MSA1Ny4wODYsNTYuODI0IDU5LjE0LDU2LjgyNEM2MC4yMDgsNTYuODI5IDYxLjI2Niw1Ni42MDUgNjIuMjQsNTYuMTY1TDYyLjI0LDU5LjgwOEM2MS4wMTksNjAuMzQ0IDU5LjY5Nyw2MC42MDggNTguMzY0LDYwLjU4M0M1NC42MDUsNjAuNTgzIDUxLjg1NCw1OC41MjkgNTEuODU0LDU0LjczMVoiIHN0eWxlPSJmaWxsOnJnYigzNyw5MSwyMjcpO2ZpbGwtcnVsZTpub256ZXJvOyIvPgogICAgICAgIDxyZWN0IHg9IjY1LjYxMiIgeT0iNDAuNzAyIiB3aWR0aD0iNC4yMjQiIGhlaWdodD0iMTkuMTgzIiBzdHlsZT0iZmlsbDpyZ2IoMzcsOTEsMjI3KTtmaWxsLXJ1bGU6bm9uemVybzsiLz4KICAgICAgICA8cGF0aCBkPSJNNTQuNzYsMjguNDk0QzU4LjIzLDI4LjQ4NiA2MS42NSwyOS4zMTMgNjQuNzMyLDMwLjkwNUM2Ny44MTUsMzIuNDk3IDcwLjQ2OSwzNC44MDcgNzIuNDcxLDM3LjY0MUw2Ny41NDksMzcuNjQxQzY1LjkzNiwzNS44NDcgNjMuOTY0LDM0LjQxNCA2MS43NjEsMzMuNDMyQzU5LjU1NywzMi40NTEgNTcuMTcyLDMxLjk0MyA1NC43NiwzMS45NDNDNTIuMzQ4LDMxLjk0MyA0OS45NjMsMzIuNDUxIDQ3Ljc2LDMzLjQzMkM0NS41NTcsMzQuNDE0IDQzLjU4NSwzNS44NDcgNDEuOTcxLDM3LjY0MUwzNy4wNSwzNy42NDFDMzkuMDUxLDM0LjgwNyA0MS43MDYsMzIuNDk3IDQ0Ljc4OCwzMC45MDVDNDcuODcxLDI5LjMxMyA1MS4yOTEsMjguNDg2IDU0Ljc2LDI4LjQ5NFoiIHN0eWxlPSJmaWxsOnJnYigyNTUsNjAsNDApO2ZpbGwtcnVsZTpub256ZXJvOyIvPgogICAgPC9nPgo8L3N2Zz4K" alt="Citi" style="height:14px;vertical-align:-3px;margin-right:6px">伊神张SWING</button><button onclick="btView('y5')">5 年全量回测</button></div><div id="bt-main"></div><div id="bt-swing" style="display:none"><div class="sect"><img src="data:image/svg+xml;base64,Cgo8c3ZnICB2aWV3Qm94PSIwIDAgNTYgMzMiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgeG1sbnM6c2VyaWY9Imh0dHA6Ly93d3cuc2VyaWYuY29tLyIgc3R5bGU9ImZpbGwtcnVsZTpldmVub2RkO2NsaXAtcnVsZTpldmVub2RkO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDoyOyI+CiAgICA8ZyB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwxLC0xNi41NDg1LC0yOC40OTQ0KSI+CiAgICAgICAgPHBhdGggZD0iTTE2LjU0OSw1MC4yNzRDMTYuNTQ5LDQ0LjUgMjEuMjc3LDQwLjAwNSAyNy40MzgsNDAuMDA1QzMxLjAwNCw0MC4wMDUgMzQuMjU5LDQxLjU5MyAzNi4xMTksNDMuOTk2TDMzLjQ0NSw0Ni42N0MzMi43MzYsNDUuNzYyIDMxLjgzMSw0NS4wMjYgMzAuNzk4LDQ0LjUxNkMyOS43NjUsNDQuMDA2IDI4LjYyOSw0My43MzYgMjcuNDc3LDQzLjcyNUMyMy43OTYsNDMuNzI1IDIwLjg1LDQ2LjQ3NyAyMC44NSw1MC4yNzRDMjAuODUsNTQuMTExIDIzLjc5Niw1Ni44NjMgMjcuNDc3LDU2Ljg2M0MyOC42NzEsNTYuODYxIDI5Ljg0OCw1Ni41ODQgMzAuOTE3LDU2LjA1M0MzMS45ODUsNTUuNTIyIDMyLjkxNyw1NC43NTEgMzMuNjM5LDUzLjgwMUwzNi4yNzQsNTYuMzk4QzM0LjQ5Miw1OC45MTcgMzEuMDgxLDYwLjU4MyAyNy40MzgsNjAuNTgzQzIxLjI3Nyw2MC41ODMgMTYuNTQ5LDU2LjA4OCAxNi41NDksNTAuMjc0WiIgc3R5bGU9ImZpbGw6cmdiKDM3LDkxLDIyNyk7ZmlsbC1ydWxlOm5vbnplcm87Ii8+CiAgICAgICAgPHJlY3QgeD0iMzkuNzYyIiB5PSI0MC43MDIiIHdpZHRoPSI0LjIyNCIgaGVpZ2h0PSIxOS4xODMiIHN0eWxlPSJmaWxsOnJnYigzNyw5MSwyMjcpO2ZpbGwtcnVsZTpub256ZXJvOyIvPgogICAgICAgIDxwYXRoIGQ9Ik01MS44NTQsNTQuNzMxTDUxLjg1NCw0NC4yNjhMNDcuMjQyLDQ0LjI2OEw0Ny4yNDIsNDAuNzAyTDUyLjA0Nyw0MC43MDJMNTIuMDQ3LDM2LjU5NEw1NiwzNC42NTZMNTYsNDAuNzAyTDYyLjI3OSw0MC43MDJMNjIuMjc5LDQ0LjI2OEw1Niw0NC4yNjhMNTYsNTQuMDM0QzU2LDU1Ljk3MSA1Ny4wODYsNTYuODI0IDU5LjE0LDU2LjgyNEM2MC4yMDgsNTYuODI5IDYxLjI2Niw1Ni42MDUgNjIuMjQsNTYuMTY1TDYyLjI0LDU5LjgwOEM2MS4wMTksNjAuMzQ0IDU5LjY5Nyw2MC42MDggNTguMzY0LDYwLjU4M0M1NC42MDUsNjAuNTgzIDUxLjg1NCw1OC41MjkgNTEuODU0LDU0LjczMVoiIHN0eWxlPSJmaWxsOnJnYigzNyw5MSwyMjcpO2ZpbGwtcnVsZTpub256ZXJvOyIvPgogICAgICAgIDxyZWN0IHg9IjY1LjYxMiIgeT0iNDAuNzAyIiB3aWR0aD0iNC4yMjQiIGhlaWdodD0iMTkuMTgzIiBzdHlsZT0iZmlsbDpyZ2IoMzcsOTEsMjI3KTtmaWxsLXJ1bGU6bm9uemVybzsiLz4KICAgICAgICA8cGF0aCBkPSJNNTQuNzYsMjguNDk0QzU4LjIzLDI4LjQ4NiA2MS42NSwyOS4zMTMgNjQuNzMyLDMwLjkwNUM2Ny44MTUsMzIuNDk3IDcwLjQ2OSwzNC44MDcgNzIuNDcxLDM3LjY0MUw2Ny41NDksMzcuNjQxQzY1LjkzNiwzNS44NDcgNjMuOTY0LDM0LjQxNCA2MS43NjEsMzMuNDMyQzU5LjU1NywzMi40NTEgNTcuMTcyLDMxLjk0MyA1NC43NiwzMS45NDNDNTIuMzQ4LDMxLjk0MyA0OS45NjMsMzIuNDUxIDQ3Ljc2LDMzLjQzMkM0NS41NTcsMzQuNDE0IDQzLjU4NSwzNS44NDcgNDEuOTcxLDM3LjY0MUwzNy4wNSwzNy42NDFDMzkuMDUxLDM0LjgwNyA0MS43MDYsMzIuNDk3IDQ0Ljc4OCwzMC45MDVDNDcuODcxLDI5LjMxMyA1MS4yOTEsMjguNDg2IDU0Ljc2LDI4LjQ5NFoiIHN0eWxlPSJmaWxsOnJnYigyNTUsNjAsNDApO2ZpbGwtcnVsZTpub256ZXJvOyIvPgogICAgPC9nPgo8L3N2Zz4K" alt="Citi" style="height:22px;vertical-align:-5px;margin-right:8px">伊神张SWING交易策略（30 天最低持有 · 正股）</div>
 <div class="sug"><b>独立策略声明</b>：本策略为针对 Citi Markets 30 天个人交易限制设计的独立新增策略，与海底捞月模拟盘策略并行、互不影响；本页签只展示信号，不执行任何交易，真实账户下单由用户本人决定。<br>
 <b>买入</b>：B1 海底捞月形态五项全过（形态分 100）＋ B2 缠论买点（一买/二买/三买）→ B3 次日开盘买入，等权 ≤10 只。<br>
@@ -1798,10 +1872,10 @@ const DATA = {"scan": {"date": "2026-12-11", "config": {"lookback": 20, "dip_min
 const ORDER={S:0,A:1,B:2,C:3,D:4};
 const SECOND_GATE={"ABT": {"label": "第二关·过关", "color": "#3fb950", "note": "跌因=并购债务+诉讼非业务；~18.6× FY26 指引；失效：收盘<$100.40"}, "AXP": {"label": "第二关·过关", "color": "#3fb950", "note": "信用干净；~17.2× adj 指引；失效：收盘<$300.90"}, "TJX": {"label": "第二关·等回调", "color": "#d4a017", "note": "基本面最强、估值最满 ~26×；等假日数据或回调"}, "CPB": {"label": "第二关·只观察", "color": "#8b949e", "note": "盈利衰退定价非错杀；失效：收盘<$21.48"}, "MPC": {"label": "第二关·逻辑不成立", "color": "#f85149", "note": "峰值盈利回落（crack $48.67/桶），非洗盘错杀"}};
 function sgBadge(t){var v=SECOND_GATE[t];if(!v)return '';return ' <span title="'+v.note+'" style="color:'+v.color+';border:1px solid '+v.color+';border-radius:4px;padding:0 4px;font-size:11px;font-weight:700;white-space:nowrap">'+v.label+'</span>';}
-const GROUPS={overview:['overview'],research:['scan','chart','upem','news','desk','macro'],pricing:['stock','pricing'],exec:['entry','chains','backtest'],portfolio:['paper','ledger','risk']};
+const GROUPS={overview:['overview'],research:['scan','chart','upem','news','desk','macro','sana'],pricing:['stock','pricing'],exec:['entry','chains','backtest'],portfolio:['paper','ledger','risk']};
 const GROUP_OF={};Object.keys(GROUPS).forEach(function(g){GROUPS[g].forEach(function(pg){GROUP_OF[pg]=g;});});
 const LAST={overview:'overview',research:'scan',pricing:'stock',exec:'entry',portfolio:'paper'};
-const PAGES=['overview','scan','chart','upem','news','desk','macro','stock','pricing','entry','chains','backtest','paper','ledger','risk'];
+const PAGES=['overview','scan','chart','upem','news','desk','macro','sana','stock','pricing','entry','chains','backtest','paper','ledger','risk'];
 function tab(id){var g=GROUP_OF[id]||'overview';LAST[g]=id;document.querySelectorAll('#gtabs button').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-g')===g);});var sub=document.getElementById('subtabs');sub.style.display=GROUPS[g].length>1?'flex':'none';sub.querySelectorAll('button').forEach(function(b){b.style.display=b.getAttribute('data-g')===g?'':'none';b.classList.toggle('active',b.getAttribute('onclick')==="tab('"+id+"')");});PAGES.forEach(function(t){document.getElementById('p-'+t).style.display=t===id?'block':'none';});if(id==='chart'&&typeof initChartTab==='function')initChartTab();if(id==='backtest'&&typeof initBacktest==='function')initBacktest();if(id==='paper'&&typeof initPaper==='function')initPaper();if(typeof applyLang==='function')applyLang();}
 function groupTab(g){tab(LAST[g]||GROUPS[g][0]);}
 function btView(v){document.getElementById('bt-main').style.display=v==='main'?'block':'none';document.getElementById('bt-swing').style.display=v==='swing'?'block':'none';document.getElementById('bt-y5').style.display=v==='y5'?'block':'none';document.querySelectorAll('#btswitch button').forEach(function(b){b.classList.toggle('active',b.getAttribute('onclick')==="btView('"+v+"')");});if(typeof applyLang==='function')applyLang();}
